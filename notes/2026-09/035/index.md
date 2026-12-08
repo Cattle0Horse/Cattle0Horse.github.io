@@ -2,7 +2,7 @@
 date: '2026-09-29T10:27:13+08:00'
 draft: false
 # title: ""
-note_tags: ["Cognition", "Technology", "Product"]
+tags: ["Cognition", "Technology", "Product"]
 source: ["https://sunilsadasivan.com/writing/first-principles-thinking/"]
 ---
 

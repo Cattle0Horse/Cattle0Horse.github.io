@@ -2,7 +2,7 @@
 date: "2026-09-02T16:44:19+08:00"
 draft: false
 # title: ""
-note_tags: ["Relationships"]
+tags: ["Relationships"]
 source: ["查尔斯·德伯 - 对话性自恋"]
 ---
 

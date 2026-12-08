@@ -2,7 +2,7 @@
 date: '2026-10-13T19:50:10+08:00'
 draft: false
 title: "在代码全部由 AI 生成的时代，如何保证产品的代码可以持续迭代、好维护、不腐化"
-note_tags: ["Technology", "AI Coding"]
+tags: ["Technology", "AI Coding"]
 source: ["https://weekly.tw93.fun/posts/280"]
 ---
 

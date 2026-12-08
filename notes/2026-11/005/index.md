@@ -2,7 +2,7 @@
 date: '2026-11-10T09:38:11+08:00'
 draft: false
 title: "怎么用 AI 做出好看的产品设计，不那么 AI Slop？"
-note_tags: ["Cognition", "Product", "UIUX"]
+tags: ["Cognition", "Product", "UIUX"]
 source: ["https://weekly.tw93.fun/posts/289"]
 ---
 

@@ -2,7 +2,7 @@
 date: '2026-10-13T21:35:02+08:00'
 draft: false
 # title: ""
-note_tags: ["Cognition"]
+tags: ["Cognition"]
 source: ["https://www.henrikkarlsson.xyz/p/on-the-compulsion-to-make-art"]
 ---
 

@@ -2,7 +2,7 @@
 date: "2026-09-02T16:58:49+08:00"
 draft: false
 # title: ""
-note_tags: ["Cognition"]
+tags: ["Cognition"]
 source: ["https://en.wikipedia.org/wiki/Learned_optimism", "https://www.owenyoung.com/quotes"]
 ---
 

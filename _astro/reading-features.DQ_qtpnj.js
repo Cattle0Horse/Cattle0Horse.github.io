@@ -1,0 +1,1 @@
+function e(e,t){let n=Symbol.for(`yinyang.reading:`+e),r=Reflect.get(document,n);if(typeof r==`function`){r();return}let i=new Map;function a(){for(let[e,t]of i)e.isConnected||(t?.(),i.delete(e));for(let n of document.querySelectorAll(e))i.has(n)||i.set(n,t(n))}Reflect.set(document,n,a),document.addEventListener(`astro:after-swap`,a),a()}export{e as t};

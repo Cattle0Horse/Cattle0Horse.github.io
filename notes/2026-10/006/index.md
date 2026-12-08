@@ -2,7 +2,7 @@
 date: '2026-10-13T20:32:24+08:00'
 draft: false
 title: "让 AI 操作 PowerPoint 去生成 PPT 不 AI 原生"
-note_tags: ["Technology", "Agent"]
+tags: ["Technology", "Agent"]
 source: ["https://mp.weixin.qq.com/s/WwonmUsDtTLAkNu2GcfNMA"]
 ---
 

@@ -2,7 +2,7 @@
 date: "2026-09-07T16:38:18+08:00"
 draft: false
 title: "表达问题：一篇文章读起来感觉很难"
-note_tags: ["Cognition"]
+tags: ["Cognition"]
 source: ["ChatGPT"]
 ---
 

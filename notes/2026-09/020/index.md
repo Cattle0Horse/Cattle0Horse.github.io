@@ -2,7 +2,7 @@
 date: "2026-09-08T11:36:05+08:00"
 draft: false
 # title: ""
-note_tags: ["Cognition", "Product"]
+tags: ["Cognition", "Product"]
 source: ["https://www.infoq.com/presentations/ai-future-engineering/"]
 ---
 

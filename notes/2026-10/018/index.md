@@ -2,7 +2,7 @@
 date: '2026-10-19T10:21:49+08:00'
 draft: false
 # title: ""
-note_tags: ["Cognition", "Technology", "AI Coding"]
+tags: ["Cognition", "Technology", "AI Coding"]
 source: ["https://wener.me/notes/dev/vibe-coding", "https://wener.me/story/how-to-trust-agent"]
 ---
 

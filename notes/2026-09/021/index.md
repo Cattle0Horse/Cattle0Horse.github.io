@@ -2,7 +2,7 @@
 date: "2026-09-08T17:20:08+08:00"
 draft: false
 # title: ""
-note_tags: ["Product"]
+tags: ["Product"]
 source: ["https://1q43.blog/post/12578/"]
 ---
 

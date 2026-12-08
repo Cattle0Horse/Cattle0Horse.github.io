@@ -2,7 +2,7 @@
 date: "2026-09-07T10:30:34+08:00"
 draft: false
 # title: ""
-note_tags: ["Cognition", "Product"]
+tags: ["Cognition", "Product"]
 source: ["https://www.douban.com/group/topic/498223196/?_spm_id=NjM5MTcwMDM&_i=8713546vKKLzYK"]
 ---
 

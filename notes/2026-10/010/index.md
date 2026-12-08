@@ -2,7 +2,7 @@
 date: '2026-10-13T21:23:51+08:00'
 draft: false
 title: "7 年后再看开源：那些真正改变软件世界的，从来不是最热闹的"
-note_tags: ["Cognition", "Product"]
+tags: ["Cognition", "Product"]
 source: ["https://cn.x-cmd.com/blog/260818"]
 ---
 

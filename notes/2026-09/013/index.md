@@ -2,7 +2,7 @@
 date: "2026-09-03T09:39:46+08:00"
 draft: false
 # title: ""
-note_tags: ["Technology", "Agent", "Agent Memory"]
+tags: ["Technology", "Agent", "Agent Memory"]
 source:
   - "[腾讯技术工程](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649802931&idx=1&sn=d1a09a7e393f439886c13f84ea8dcde4)"
 ---

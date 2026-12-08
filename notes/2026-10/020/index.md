@@ -2,7 +2,7 @@
 date: '2026-10-27T10:51:28+08:00'
 draft: false
 title: "Skill 编写的六个常见问题"
-note_tags: ["Technology", "Agent", "skill",]
+tags: ["Technology", "Agent", "skill",]
 source: ["https://www.bilibili.com/video/BV1o4Ku6TEv8/"]
 ---
 

@@ -2,7 +2,7 @@
 date: '2026-10-13T21:25:47+08:00'
 draft: false
 title: "如果目标是体验，你就永远不会输"
-note_tags: ["Cognition"]
+tags: ["Cognition"]
 source: ["https://www.startingfromnix.com/p/if-experience-is-the-goal-then-you", "https://wmyskxz.cn/weekly/185/"]
 ---
 

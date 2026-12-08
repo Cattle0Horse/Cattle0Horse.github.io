@@ -2,7 +2,7 @@
 date: '2026-10-13T21:31:16+08:00'
 draft: false
 title: "文件系统是 Agent 的省钱答案"
-note_tags: ["Technology", "Agent"]
+tags: ["Technology", "Agent"]
 source: ["https://mp.weixin.qq.com/s/VdjhAzjmdAkL-aHRGiEUHw"]
 ---
 

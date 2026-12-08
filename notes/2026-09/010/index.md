@@ -2,7 +2,7 @@
 date: "2026-09-02T17:30:14+08:00"
 draft: false
 # title: ""
-note_tags: ["Technology"]
+tags: ["Technology"]
 source: ["https://blog.mikeswanson.com/backseat-software/", "https://www.owenyoung.com/quotes"]
 ---
 

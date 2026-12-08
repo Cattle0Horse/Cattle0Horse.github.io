@@ -2,7 +2,7 @@
 date: '2026-09-24T16:52:02+08:00'
 draft: false
 # title: ""
-note_tags: ["Relationships", "Cognition"]
+tags: ["Relationships", "Cognition"]
 source: ["[我们从未看见彼此](https://mp.weixin.qq.com/s/JggCBKFygEO4zEfzyy9yKw)", "https://wmyskxz.cn/weekly/188/"]
 ---
 

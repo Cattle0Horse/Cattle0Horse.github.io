@@ -2,7 +2,7 @@
 date: '2026-10-28T15:08:25+08:00'
 draft: false
 # title: ""
-note_tags: ["Technology", "Agent"]
+tags: ["Technology", "Agent"]
 source: ["https://developers.openai.com/api/docs/guides/tools-tool-search"]
 ---
 

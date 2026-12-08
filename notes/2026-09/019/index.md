@@ -2,7 +2,7 @@
 date: "2026-09-07T16:42:30+08:00"
 draft: false
 title: "学而不思则罔，思而不学则殆"
-note_tags: ["Cognition"]
+tags: ["Cognition"]
 source: ["https://mp.weixin.qq.com/s/4t-Hx1WxtgPwJl7TGA9pbA"]
 ---
 

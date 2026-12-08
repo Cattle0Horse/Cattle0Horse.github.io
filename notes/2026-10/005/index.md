@@ -2,7 +2,7 @@
 date: '2026-10-13T20:00:47+08:00'
 draft: false
 title: "尽职编程：AI Coding 时代的个体产出差异的来源"
-note_tags: ["Cognition", "Technology", "AI Coding"]
+tags: ["Cognition", "Technology", "AI Coding"]
 source: ["https://blog.joway.io/posts/software-engineering-with-ai-coding/"]
 ---
 

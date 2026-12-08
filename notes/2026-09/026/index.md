@@ -2,7 +2,7 @@
 date: '2026-09-14T10:10:58+08:00'
 draft: false
 title: "我什么停掉了投入半年的 AI 社交产品"
-note_tags: ["Product", "Business"]
+tags: ["Product", "Business"]
 source: ["https://mp.weixin.qq.com/s/FVy9LHFHxOZr1uc216HAjw"]
 ---
 

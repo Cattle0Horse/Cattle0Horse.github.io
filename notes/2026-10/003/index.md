@@ -2,7 +2,7 @@
 date: '2026-10-13T19:58:07+08:00'
 draft: false
 title: "我的 AI 原生开发流程：一个真实案例的完整复盘"
-note_tags: ["Technology", "Product"]
+tags: ["Technology", "Product"]
 source: ["https://baoyu.io/blog/2026-08-24/ai-native-dev-workflow"]
 ---
 

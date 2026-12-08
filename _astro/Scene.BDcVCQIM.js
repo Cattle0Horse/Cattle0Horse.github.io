@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime.C67a1HSz.js";var t=e();function n({name:e,title:n,styles:r,children:i}){return(0,t.jsxs)(`section`,{className:`nf-scene nf-${e}-scene`,"data-nf-scene":e,children:[(0,t.jsx)(`style`,{children:r}),(0,t.jsx)(`h1`,{className:`sr-only`,children:n}),i]})}export{n as t};

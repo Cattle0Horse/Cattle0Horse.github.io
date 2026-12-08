@@ -2,7 +2,7 @@
 date: '2026-10-13T21:33:41+08:00'
 draft: false
 title: "大公司与创业公司的 AI Coding 体验差异"
-note_tags: ["Technology", "AI Coding"]
+tags: ["Technology", "AI Coding"]
 source: ["https://blog.joway.io/posts/ai-coding-in-big-and-startup-company/"]
 ---
 

@@ -2,7 +2,7 @@
 date: '2026-10-16T17:10:12+08:00'
 draft: false
 title: "UI/UX 术语"
-note_tags: ["Technology", "Product", "UIUX"]
+tags: ["Technology", "Product", "UIUX"]
 ---
 
 UI（User Interface，用户界面）关注页面怎样呈现、怎样操作；UX（User Experience，用户体验）关注使用过程是否清楚、顺畅、可控

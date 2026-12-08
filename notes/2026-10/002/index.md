@@ -2,7 +2,7 @@
 date: '2026-10-13T19:57:03+08:00'
 draft: false
 title: "关于 Agent 的几个判断"
-note_tags: ["Product"]
+tags: ["Product"]
 source: ["https://baoyu.io/blog/2026-07-28/agent-judgments"]
 ---
 

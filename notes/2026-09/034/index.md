@@ -2,7 +2,7 @@
 date: '2026-09-28T10:29:50+08:00'
 draft: false
 title: "聊天或许并不是个人 Agent 的正确打开方式"
-note_tags: ["Product", "Agent"]
+tags: ["Product", "Agent"]
 source: ["https://blog.joway.io/posts/ai-personal-agent/"]
 ---
 

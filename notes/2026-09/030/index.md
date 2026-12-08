@@ -2,7 +2,7 @@
 date: '2026-09-18T11:44:16+08:00'
 draft: false
 title: "警惕碎片化陷阱！如何让你的知识体系价值最大化？"
-note_tags: ["Cognition"]
+tags: ["Cognition"]
 source: ["https://cr7258.github.io/about/"]
 ---
 

@@ -2,7 +2,7 @@
 date: '2026-10-13T20:00:03+08:00'
 draft: false
 title: "Warp 如何让 Agent 自我进化"
-note_tags: ["Technology"]
+tags: ["Technology"]
 source: ["https://baoyu.io/blog/2026-08-28/warp-self-improving-agents"]
 ---
 

@@ -2,7 +2,7 @@
 date: "2026-09-07T10:31:51+08:00"
 draft: false
 title: "精要主义：你不能拥有一切"
-note_tags: ["Cognition"]
+tags: ["Cognition"]
 source: ["https://wmyskxz.cn/weekly/187/", "https://book.douban.com/subject/26761859/"]
 ---
 

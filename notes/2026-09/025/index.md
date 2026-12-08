@@ -2,7 +2,7 @@
 date: "2026-09-11T09:32:01+08:00"
 draft: false
 title: "在开始构建任何东西之前，问自己三个问题"
-note_tags: ["Product"]
+tags: ["Product"]
 source: ["https://jordanlord.co.uk/blog/3-constraints/"]
 ---
 

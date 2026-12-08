@@ -2,7 +2,7 @@
 date: "2026-09-07T16:18:44+08:00"
 draft: false
 title: "AI代理的上下文工程：构建Manus的经验教训"
-note_tags: ["Technology", "Agent"]
+tags: ["Technology", "Agent"]
 source:
   ["https://manus.im/zh-cn/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus"]
 ---

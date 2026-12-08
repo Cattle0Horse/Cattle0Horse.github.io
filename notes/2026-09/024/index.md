@@ -2,7 +2,7 @@
 date: "2026-09-09T13:45:36+08:00"
 draft: false
 # title: ""
-note_tags: ["Cognition"]
+tags: ["Cognition"]
 source: ["[宝玉](https://mp.weixin.qq.com/s/TTMoHgzOC66VdkxJNCEjYw)"]
 ---
 

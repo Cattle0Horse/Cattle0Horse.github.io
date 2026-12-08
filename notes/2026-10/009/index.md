@@ -2,7 +2,7 @@
 date: '2026-10-13T21:22:28+08:00'
 draft: false
 title: "别迷信“最强的工具”：为什么真正改变世界的往往是廉价的试错？"
-note_tags: ["Cognition"]
+tags: ["Cognition"]
 source: ["https://cn.x-cmd.com/blog/260808-raspberrypi-lowcosttrialanderror"]
 ---
 
