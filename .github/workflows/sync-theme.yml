@@ -18,34 +18,42 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
         with:
-          fetch-depth: 0
           ref: ${{ github.ref_name }}
 
-      # submodule 的 url 是 SSH 形式，CI 里没有 SSH key，改写为 HTTPS
-      - name: Rewrite submodule URL for CI
-        run: git config --global url."https://github.com/".insteadOf "git@github.com:"
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
 
-      - name: Update theme submodule to latest
-        run: git submodule update --init --remote themes/yinyang
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          cache: pnpm
+
+      - name: Update theme and build
+        run: |
+          pnpm update astro-theme-yinyang
+          pnpm build
 
       - name: Commit and push
         id: update
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add themes/yinyang
+          git add pnpm-lock.yaml
           if git diff --cached --quiet; then
-            echo "Theme already up to date, nothing to commit"
-          else
-            short_hash=$(git -C themes/yinyang rev-parse --short HEAD)
-            git commit -m "chore: sync theme to ${short_hash}"
-            git push
-            echo "changed=true" >> "$GITHUB_OUTPUT"
+            exit 0
           fi
+          theme_revision=$(sed -nE 's#^ +version: https://codeload\.github\.com/Cattle0Horse/astro-theme-yinyang/tar\.gz/([0-9a-f]{40}).*$#\1#p' pnpm-lock.yaml)
+          commit_subject="chore(deps): 同步 YinYang Astro 主题"
+          if [[ -n "$theme_revision" ]]; then
+            commit_subject+="至 ${theme_revision:0:7}"
+          fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit \
+            -m "$commit_subject" \
+            -m "- 将上游主分支的主题更新纳入下一次站点构建"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
 
-      # GITHUB_TOKEN 推送不会触发 push 工作流，需要显式触发站点部署
       - name: Deploy updated site
         if: steps.update.outputs.changed == 'true' && github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh workflow run hugo.yml --ref "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY"
+        run: gh workflow run astro.yml --ref "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY"

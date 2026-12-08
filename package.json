@@ -1,0 +1,21 @@
+{
+  "name": "cattlehorse-blog",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.16.1",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@astrojs/react": "^7.1.9",
+    "astro": "7.4.13",
+    "astro-theme-yinyang": "git+https://github.com/Cattle0Horse/astro-theme-yinyang.git#main",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}

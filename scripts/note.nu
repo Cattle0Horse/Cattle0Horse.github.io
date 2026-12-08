@@ -1,7 +1,7 @@
 def main [] {
   let now = date now
   let month = ($now | format date "%Y-%m")
-  let notes_dir = (["content" "notes" $month] | path join)
+  let notes_dir = (["src" "content" "notes" $month] | path join)
 
   let numbers = if ($notes_dir | path exists) {
     ls $notes_dir
@@ -23,18 +23,25 @@ def main [] {
   }
 
   let filename = (($next | fill --alignment right --character '0' --width 3) + ".md")
-  let content_path = (["notes" $month $filename] | path join)
-  let target_path = (["content" $content_path] | path join)
+  let target_path = ([$notes_dir $filename] | path join)
 
   if ($target_path | path exists) {
     error make { msg: $"Note already exists: ($target_path)" }
   }
 
-  ^hugo new content $content_path
-
-  if $env.LAST_EXIT_CODE != 0 {
-    error make { msg: $"Failed to create Note: ($target_path)" }
-  }
+  let date = ($now | format date "%Y-%m-%dT%H:%M:%S%:z")
+  mkdir $notes_dir
+  [
+    '---'
+    $'date: "($date)"'
+    'draft: false'
+    '# title: ""'
+    '# tags: ["Relationships", "Cognition", "Technology", "Product", "Business"]'
+    '# source: []'
+    '---'
+    ''
+    ''
+  ] | str join (char nl) | save $target_path
 
   ^code $target_path
 }
