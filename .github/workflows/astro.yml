@@ -28,10 +28,22 @@ jobs:
       - name: Build
         run: pnpm build
 
+      - name: Prepare deployment commit message
+        id: deployment-message
+        run: |
+          source_message=$(git log -1 --format=%B)
+          source_commit=$(git rev-parse HEAD)
+          delimiter=$(node -p 'require("node:crypto").randomUUID()')
+          {
+            printf 'message<<%s\n' "$delimiter"
+            printf '%s\n\nSource-Commit: %s\n' "${source_message:-chore: 发布站点}" "$source_commit"
+            printf '%s\n' "$delimiter"
+          } >> "$GITHUB_OUTPUT"
+
       - name: Deploy
         uses: peaceiris/actions-gh-pages@v4
         with:
           personal_token: ${{ secrets.GH_PAGE_ACTION_TOKEN }}
           publish_branch: gh-pages
           publish_dir: ./dist
-          commit_message: ${{ github.event.head_commit.message }}
+          full_commit_message: ${{ steps.deployment-message.outputs.message }}
