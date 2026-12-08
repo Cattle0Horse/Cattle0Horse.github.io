@@ -12,6 +12,13 @@ export default defineConfig({
       language: "zh-CN",
       timeZone: "Asia/Shanghai",
       favicon: "logo.png",
+      navigation: [
+        { label: "Blog", href: "/", icon: "home", section: "/posts/" },
+        { label: "Notes", href: "/notes/", icon: "notes", section: "/notes/" },
+        { label: "Tags", href: "/tags/", icon: "tags", section: "/tags/" },
+        { label: "RSS", href: "/index.xml", icon: "rss" },
+        { label: "Github", href: "https://github.com/cattle0horse", icon: "github" }
+      ],
       editPage: { repository: "Cattle0Horse/Cattle0Horse.github.io", branch: "main" }
     })
   ]
