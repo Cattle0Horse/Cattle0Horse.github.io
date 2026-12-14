@@ -174,7 +174,7 @@ importers:
         version: 7.4.13(@astrojs/markdown-remark@7.3.10)(jiti@2.7.0)(yaml@2.9.1)
       astro-theme-yinyang:
         specifier: git+https://github.com/Cattle0Horse/astro-theme-yinyang.git#main
-        version: https://codeload.github.com/Cattle0Horse/astro-theme-yinyang/tar.gz/e96e54fd236315a5904e303193fe3132f830586c(@astrojs/react@7.1.9(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.1(jiti@2.7.0)(yaml@2.9.1)))(@types/react@19.3.3)(astro@7.4.13(@astrojs/markdown-remark@7.3.10)(jiti@2.7.0)(yaml@2.9.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.1(jiti@2.7.0)(yaml@2.9.1))
+        version: https://codeload.github.com/Cattle0Horse/astro-theme-yinyang/tar.gz/4e01bef4a3013b9e4fcf853f22346f84deda3f8b(@astrojs/react@7.1.9(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.1(jiti@2.7.0)(yaml@2.9.1)))(@types/react@19.3.3)(astro@7.4.13(@astrojs/markdown-remark@7.3.10)(jiti@2.7.0)(yaml@2.9.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.1(jiti@2.7.0)(yaml@2.9.1))
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -1037,8 +1037,8 @@ packages:
     resolution: {integrity: sha512-LElXdjswlqjWrPpJFg1Fx4wpkOCxj1TDHlSV4PlaRxHGWko024xICaa97ZkMfs6DRKlCguiAI+rbXv5GWwXIkg==}
     hasBin: true
 
-  astro-theme-yinyang@https://codeload.github.com/Cattle0Horse/astro-theme-yinyang/tar.gz/e96e54fd236315a5904e303193fe3132f830586c:
-    resolution: {gitHosted: true, integrity: sha512-DorXTWTEyKLM8yXmS3ZVnysNtg9sW3DWUDL01/DxTDUeI4Phndu3fn9d3qgQ6bfp8Z/xHi5VnQ9gaXxIA3uCDw==, tarball: https://codeload.github.com/Cattle0Horse/astro-theme-yinyang/tar.gz/e96e54fd236315a5904e303193fe3132f830586c}
+  astro-theme-yinyang@https://codeload.github.com/Cattle0Horse/astro-theme-yinyang/tar.gz/4e01bef4a3013b9e4fcf853f22346f84deda3f8b:
+    resolution: {gitHosted: true, integrity: sha512-YMGZNWo2TAeAfeIJBGzlUpmeQl8BspfJDQJXCmtvAd3OdNrkZ8B6yjLVa84E39D0/J2YsNXCUpWoQ7X2jII1Xg==, tarball: https://codeload.github.com/Cattle0Horse/astro-theme-yinyang/tar.gz/4e01bef4a3013b9e4fcf853f22346f84deda3f8b}
     version: 0.1.0
     engines: {node: '>=24.0.0'}
     peerDependencies:
@@ -1499,6 +1499,9 @@ packages:
   mdast-util-definitions@6.0.0:
     resolution: {integrity: sha512-scTllyX6pnYNZH/AIp/0ePz6s4cZtARxImwoPJ7kS42n+MnVsI4XbnG6d4ibehRIldYMWM2LD7ImQblVhUejVQ==}
 
+  mdast-util-directive@3.2.1:
+    resolution: {integrity: sha512-KAzmHyiPBxPEgX9dh+uk6a9xivmiQIqAvRnQSMm3xkk+iX/EsXEXHT1CTGsMc3jerKDCbQbOgLEejfrUjRTnaw==}
+
   mdast-util-find-and-replace@3.0.5:
     resolution: {integrity: sha512-of3wZLEBWpK8mSYy8wmKnwyxfUKjhCkXxGLz45DVBqfcahTP37LscCK+0oAZh+ReZ5OunPDkB2zdGMIxrojLhw==}
 
@@ -1558,6 +1561,9 @@ packages:
 
   micromark-core-commonmark@2.0.4:
     resolution: {integrity: sha512-wxEeE8v8XVvOrxn1TZj74qYhAtTQsSqufHVS3uNVyT1MupXxhyaHk8/9xDNPh9BmL77QNDgWTkZ3RsYHB2ry7w==}
+
+  micromark-extension-directive@4.0.0:
+    resolution: {integrity: sha512-/C2nqVmXXmiseSSuCdItCMho7ybwwop6RrrRPk0KbOHW21JKoCldC+8rFOaundDoRBUWBnJJcxeA/Kvi34WQXg==}
 
   micromark-extension-gfm-autolink-literal@2.1.0:
     resolution: {integrity: sha512-oOg7knzhicgQ3t4QCjCWgTmfNhvQbDDnJeVu9v81r7NltNCVmhPy1fJRX27pISafdjL+SVc4d3l48Gb6pbRypw==}
@@ -2900,7 +2906,7 @@ snapshots:
 
   astring@1.9.0: {}
 
-  astro-theme-yinyang@https://codeload.github.com/Cattle0Horse/astro-theme-yinyang/tar.gz/e96e54fd236315a5904e303193fe3132f830586c(@astrojs/react@7.1.9(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.1(jiti@2.7.0)(yaml@2.9.1)))(@types/react@19.3.3)(astro@7.4.13(@astrojs/markdown-remark@7.3.10)(jiti@2.7.0)(yaml@2.9.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.1(jiti@2.7.0)(yaml@2.9.1)):
+  astro-theme-yinyang@https://codeload.github.com/Cattle0Horse/astro-theme-yinyang/tar.gz/4e01bef4a3013b9e4fcf853f22346f84deda3f8b(@astrojs/react@7.1.9(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.1(jiti@2.7.0)(yaml@2.9.1)))(@types/react@19.3.3)(astro@7.4.13(@astrojs/markdown-remark@7.3.10)(jiti@2.7.0)(yaml@2.9.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.1(jiti@2.7.0)(yaml@2.9.1)):
     dependencies:
       '@astrojs/markdown-remark': 7.3.10
       '@astrojs/react': 7.1.9(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.1(jiti@2.7.0)(yaml@2.9.1))
@@ -2913,9 +2919,11 @@ snapshots:
       hast-util-to-html: 9.0.7
       katex: 0.16.47
       lucide-react: 1.88.0(@types/react@19.3.3)(react@19.3.1)
+      mdast-util-directive: 3.2.1
       mdast-util-gfm: 3.1.0
       mdast-util-math: 3.0.0
       mdast-util-to-markdown: 2.2.6
+      micromark-extension-directive: 4.0.0
       micromark-util-symbol: 2.0.1
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -3504,6 +3512,20 @@ snapshots:
       '@types/unist': 3.0.3
       unist-util-visit: 5.2.0
 
+  mdast-util-directive@3.2.1:
+    dependencies:
+      '@types/mdast': 4.0.4
+      '@types/unist': 3.0.3
+      ccount: 2.0.1
+      devlop: 1.1.0
+      mdast-util-from-markdown: 2.1.0
+      mdast-util-to-markdown: 2.2.6
+      micromark-util-character: 2.1.1
+      parse-entities: 4.0.2
+      stringify-entities: 4.0.5
+    transitivePeerDependencies:
+      - supports-color
+
   mdast-util-find-and-replace@3.0.5:
     dependencies:
       '@types/mdast': 4.0.4
@@ -3706,6 +3728,16 @@ snapshots:
       micromark-util-subtokenize: 2.1.0
       micromark-util-symbol: 2.0.1
       micromark-util-types: 2.0.3
+
+  micromark-extension-directive@4.0.0:
+    dependencies:
+      devlop: 1.1.0
+      micromark-factory-space: 2.1.0
+      micromark-factory-whitespace: 2.0.1
+      micromark-util-character: 2.1.1
+      micromark-util-symbol: 2.0.1
+      micromark-util-types: 2.0.3
+      parse-entities: 4.0.2
 
   micromark-extension-gfm-autolink-literal@2.1.0:
     dependencies:
