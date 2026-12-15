@@ -174,7 +174,7 @@ importers:
         version: 7.4.13(@astrojs/markdown-remark@7.4.0)(jiti@2.7.0)(yaml@2.9.1)
       astro-theme-yinyang:
         specifier: git+https://github.com/Cattle0Horse/astro-theme-yinyang.git#main
-        version: https://codeload.github.com/Cattle0Horse/astro-theme-yinyang/tar.gz/ef32619923a283d77f083bdbec2a9fbdc2147dd0(@astrojs/react@7.1.9(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.1(jiti@2.7.0)(yaml@2.9.1)))(@types/react@19.3.3)(astro@7.4.13(@astrojs/markdown-remark@7.4.0)(jiti@2.7.0)(yaml@2.9.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.1(jiti@2.7.0)(yaml@2.9.1))
+        version: https://codeload.github.com/Cattle0Horse/astro-theme-yinyang/tar.gz/63efb6224e1359b734a2039754155277d270410e(@astrojs/react@7.1.9(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.1(jiti@2.7.0)(yaml@2.9.1)))(@types/react@19.3.3)(astro@7.4.13(@astrojs/markdown-remark@7.4.0)(jiti@2.7.0)(yaml@2.9.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.1(jiti@2.7.0)(yaml@2.9.1))
       react:
         specifier: ^19.3.1
         version: 19.3.1
@@ -1040,8 +1040,8 @@ packages:
     resolution: {integrity: sha512-LElXdjswlqjWrPpJFg1Fx4wpkOCxj1TDHlSV4PlaRxHGWko024xICaa97ZkMfs6DRKlCguiAI+rbXv5GWwXIkg==}
     hasBin: true
 
-  astro-theme-yinyang@https://codeload.github.com/Cattle0Horse/astro-theme-yinyang/tar.gz/ef32619923a283d77f083bdbec2a9fbdc2147dd0:
-    resolution: {gitHosted: true, integrity: sha512-U1kERNYThpA/HfkZruXYxoV16hYwU3H/rDOyvwYpVKlr9mbB/gQ1Kzhdg+pDpsfyHiEublj31pKQVQx3wFhYag==, tarball: https://codeload.github.com/Cattle0Horse/astro-theme-yinyang/tar.gz/ef32619923a283d77f083bdbec2a9fbdc2147dd0}
+  astro-theme-yinyang@https://codeload.github.com/Cattle0Horse/astro-theme-yinyang/tar.gz/63efb6224e1359b734a2039754155277d270410e:
+    resolution: {gitHosted: true, integrity: sha512-dIqhubqUgeOQXduGtiGnARpnrNImOEp/5YQl1Uylk9p59uARxd/NCLinOlEs+ZU57FWNvRcm4nvUXzOPorx9/w==, tarball: https://codeload.github.com/Cattle0Horse/astro-theme-yinyang/tar.gz/63efb6224e1359b734a2039754155277d270410e}
     version: 0.1.0
     engines: {node: '>=24.0.0'}
     peerDependencies:
@@ -3008,7 +3008,7 @@ snapshots:
 
   astring@1.9.0: {}
 
-  astro-theme-yinyang@https://codeload.github.com/Cattle0Horse/astro-theme-yinyang/tar.gz/ef32619923a283d77f083bdbec2a9fbdc2147dd0(@astrojs/react@7.1.9(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.1(jiti@2.7.0)(yaml@2.9.1)))(@types/react@19.3.3)(astro@7.4.13(@astrojs/markdown-remark@7.4.0)(jiti@2.7.0)(yaml@2.9.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.1(jiti@2.7.0)(yaml@2.9.1)):
+  astro-theme-yinyang@https://codeload.github.com/Cattle0Horse/astro-theme-yinyang/tar.gz/63efb6224e1359b734a2039754155277d270410e(@astrojs/react@7.1.9(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.1(jiti@2.7.0)(yaml@2.9.1)))(@types/react@19.3.3)(astro@7.4.13(@astrojs/markdown-remark@7.4.0)(jiti@2.7.0)(yaml@2.9.1))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.1(jiti@2.7.0)(yaml@2.9.1)):
     dependencies:
       '@astrojs/markdown-remark': 7.4.0
       '@astrojs/react': 7.1.9(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.1(jiti@2.7.0)(yaml@2.9.1))
