@@ -1,0 +1,294 @@
+<!DOCTYPE html><html data-astro-transition-scope="astro-vvmeq654-1" lang="zh-CN" data-palette="indigo" data-font-size="15"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="text-scale" content="scale"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="color-scheme" content="light dark"><meta name="theme-color" content="#fcf8f0" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#1b1a1d" media="(prefers-color-scheme: dark)"><style>:root{color-scheme:light dark;--paper-light:oklch(98% .012 85);--paper-dark:oklch(22% .005 298);--paper-fallback:var(--paper-light);--paper:var(--paper-fallback);background-color:var(--paper)}:root:is([data-theme-mode=light],:has(>head>meta[name=color-scheme][content=light])){color-scheme:light}:root:is([data-theme-mode=dark],:has(>head>meta[name=color-scheme][content=dark])){color-scheme:dark}:root[data-theme=dark]{--paper-fallback:var(--paper-dark)}@media (prefers-color-scheme:dark){:root:not([data-theme]){--paper-fallback:var(--paper-dark)}}@supports (color:light-dark(black, white)){:root{--paper:light-dark(var(--paper-light),var(--paper-dark))}}</style><script data-palettes="indigo,violet,teal,amber,rose,graphite">{let e=document.currentScript?.dataset.palettes?.split(`,`).filter(Boolean)??[],t=document.documentElement;(function(e,t){if(window.yinyangAppearance)return;let n=`yinyang:appearance`,r=matchMedia(`(prefers-color-scheme: dark)`),i={light:document.querySelector(`meta[name="theme-color"][media*="light"]`)?.content||`#fcf8f0`,dark:document.querySelector(`meta[name="theme-color"][media*="dark"]`)?.content||`#1b1a1d`},a=/* @__PURE__ */ new Set,o=[`system`,`light`,`dark`],s=[14,15,16,17,18],c=()=>{try{let e=JSON.parse(localStorage.getItem(n)??`null`);return e&&typeof e==`object`?e:{mode:localStorage.getItem(`theme`),palette:localStorage.getItem(`palette`)??void 0}}catch{return{}}},l=n=>({mode:n.mode&&o.includes(n.mode)?n.mode:t.mode,palette:n.palette&&e.includes(n.palette)?n.palette:t.palette,size:n.size&&s.includes(n.size)?n.size:t.size}),u=l(c()),d=e=>{let t=e.ownerDocument,n=t.querySelector(`meta[name="color-scheme"]`),a=u.mode===`system`?r.matches?`dark`:`light`:u.mode;n&&(n.content=u.mode===`system`?`light dark`:u.mode);let o=t.querySelector(`meta[name="theme-color"][media*="light"]`),s=t.querySelector(`meta[name="theme-color"][media*="dark"]`);o&&(o.content=u.mode===`system`?i.light:i[a]),s&&(s.content=u.mode===`system`?i.dark:i[a]),e.dataset.js=``,e.dataset.themeMode=u.mode,e.dataset.theme=a,e.dataset.palette=u.palette,e.dataset.fontSize=String(u.size)},f=()=>a.forEach(e=>e());window.yinyangAppearance={read:()=>u,subscribe:e=>(a.add(e),()=>{a.delete(e)}),update:e=>{u=l({...u,...e}),d(document.documentElement);try{localStorage.setItem(n,JSON.stringify(u))}catch{}f()}},window.addEventListener(`storage`,e=>{e.key!==n&&e.key!==null||e.storageArea===window.sessionStorage||(u=l(c()),d(document.documentElement),f())}),r.addEventListener(`change`,()=>d(document.documentElement)),document.addEventListener(`astro:before-swap`,e=>d(e.newDocument.documentElement)),d(document.documentElement)})(e,{mode:`system`,palette:t.dataset.palette??e[0]??`indigo`,size:Number(t.dataset.fontSize)||15})}</script><title>1.计算机系统漫步 · CattleHorse&#39;s Blog</title><meta name="description" content="1.计算机系统漫步"><link rel="icon" href="/logo.png"><link rel="apple-touch-icon" href="/logo.png"><link rel="manifest" href="/site.webmanifest"><link rel="stylesheet" href="/fonts/ui.css"><link rel="stylesheet" href="/_astro/reading.DoDoSfOF.css"><link rel="stylesheet" data-code-font href="/fonts/code.css"><link rel="stylesheet" href="/fonts/reading.css" media="print" onload="this.removeAttribute('media')"><link rel="canonical" href="https://cattle0horse.github.io/posts/csapp/1-computer-system-walk/"><meta property="og:site_name" content="CattleHorse's Blog"><meta property="og:locale" content="zh_CN"><meta property="og:title" content="1.计算机系统漫步 · CattleHorse's Blog"><meta property="og:description" content="1.计算机系统漫步"><meta property="og:type" content="article"><meta property="og:url" content="https://cattle0horse.github.io/posts/csapp/1-computer-system-walk/"><meta property="og:image" content="https://cattle0horse.github.io/og/posts/csapp/1-computer-system-walk.png?v=843c9d3c08"><meta property="og:image:alt" content="1.计算机系统漫步"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/png"><meta property="article:published_time" content="2025-03-19T00:00:00.000Z"><meta property="article:author" content="CattleHorse"><meta property="article:tag" content="CSAPP"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="1.计算机系统漫步 · CattleHorse's Blog"><meta name="twitter:description" content="1.计算机系统漫步"><meta name="twitter:image" content="https://cattle0horse.github.io/og/posts/csapp/1-computer-system-walk.png?v=843c9d3c08"><meta name="twitter:image:alt" content="1.计算机系统漫步"><link rel="alternate" type="application/rss+xml" title="Blog" href="/index.xml"><link rel="alternate" type="application/rss+xml" title="Notes" href="/notes/index.xml"><link rel="alternate" type="text/markdown; charset=utf-8" title="1.计算机系统漫步 — Markdown" href="/posts/csapp/1-computer-system-walk.md"><link rel="alternate" type="text/plain" title="CattleHorse's Blog — llms.txt" href="/llms.txt"><link rel="sitemap" type="application/xml" href="/sitemap.xml"><script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"1.计算机系统漫步","description":"1.计算机系统漫步","url":"https://cattle0horse.github.io/posts/csapp/1-computer-system-walk/","mainEntityOfPage":{"@type":"WebPage","@id":"https://cattle0horse.github.io/posts/csapp/1-computer-system-walk/"},"inLanguage":"zh-CN","datePublished":"2025-03-19T00:00:00.000Z","image":"https://cattle0horse.github.io/og/posts/csapp/1-computer-system-walk.png?v=843c9d3c08","keywords":["CSAPP"],"author":{"@type":"Person","name":"CattleHorse"}}</script><meta name="astro-view-transitions-enabled" content="true"><meta name="astro-view-transitions-fallback" content="animate"><script type="module" src="/_astro/ClientRouter.astro_astro_type_script_index_0_lang.C-vQ0Ne-.js"></script><noscript><link rel="stylesheet" href="/fonts/reading.css"><style>
+        [data-enhancement] {
+          display: none !important;
+        }
+      </style></noscript><link rel="stylesheet" href="/_astro/SiteLayout.CUtlhFuY.css"><script type="module" src="/_astro/page.qelAZi5E.js"></script><style>[data-astro-transition-scope="astro-vvmeq654-1"] { view-transition-name: astro-vvmeq654-1; }@layer astro { ::view-transition-old(astro-vvmeq654-1) { animation: none; opacity: 0; mix-blend-mode: normal; }::view-transition-new(astro-vvmeq654-1) { animation: none; mix-blend-mode: normal; }::view-transition-group(astro-vvmeq654-1) { animation: none } }[data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-vvmeq654-1"],
+			[data-astro-transition-fallback="old"][data-astro-transition-scope="astro-vvmeq654-1"] { animation: none; mix-blend-mode: normal; }[data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-vvmeq654-1"],
+			[data-astro-transition-fallback="new"][data-astro-transition-scope="astro-vvmeq654-1"] { animation: none; mix-blend-mode: normal; }</style><style>[data-astro-transition-scope="astro-toeilhol-2"] { view-transition-name: reading-content; }@layer astro { ::view-transition-old(reading-content) { 
+	animation-duration: 140ms;
+	animation-timing-function: ease-in;
+	animation-fill-mode: both;
+	animation-name: reading-page-out; }::view-transition-new(reading-content) { 
+	animation-duration: 1ms;
+	animation-name: reading-page-ready; }[data-astro-transition=back]::view-transition-old(reading-content) { 
+	animation-duration: 140ms;
+	animation-timing-function: ease-in;
+	animation-fill-mode: both;
+	animation-name: reading-page-out; }[data-astro-transition=back]::view-transition-new(reading-content) { 
+	animation-duration: 1ms;
+	animation-name: reading-page-ready; } }[data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-toeilhol-2"],
+			[data-astro-transition-fallback="old"][data-astro-transition-scope="astro-toeilhol-2"] { 
+	animation-duration: 140ms;
+	animation-timing-function: ease-in;
+	animation-fill-mode: both;
+	animation-name: reading-page-out; }[data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-toeilhol-2"],
+			[data-astro-transition-fallback="new"][data-astro-transition-scope="astro-toeilhol-2"] { 
+	animation-duration: 1ms;
+	animation-name: reading-page-ready; }[data-astro-transition=back][data-astro-transition-fallback="old"] [data-astro-transition-scope="astro-toeilhol-2"],
+			[data-astro-transition=back][data-astro-transition-fallback="old"][data-astro-transition-scope="astro-toeilhol-2"] { 
+	animation-duration: 140ms;
+	animation-timing-function: ease-in;
+	animation-fill-mode: both;
+	animation-name: reading-page-out; }[data-astro-transition=back][data-astro-transition-fallback="new"] [data-astro-transition-scope="astro-toeilhol-2"],
+			[data-astro-transition=back][data-astro-transition-fallback="new"][data-astro-transition-scope="astro-toeilhol-2"] { 
+	animation-duration: 1ms;
+	animation-name: reading-page-ready; }</style></head><body><svg class="reading-sprite" aria-hidden="true" focusable="false"><defs><symbol id="yi-copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></symbol><symbol id="yi-loader-circle" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-6.219-8.56"></path></symbol><symbol id="yi-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"></path></symbol><symbol id="yi-circle-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><line x1="12" x2="12" y1="8" y2="12"></line><line x1="12" x2="12.01" y1="16" y2="16"></line></symbol><symbol id="yi-list-ordered" viewBox="0 0 24 24"><path d="M11 5h10"></path><path d="M11 12h10"></path><path d="M11 19h10"></path><path d="M4 4h1v5"></path><path d="M4 9h2"></path><path d="M6.5 20H3.4c0-1 2.6-1.925 2.6-3.5a1.5 1.5 0 0 0-2.6-1.02"></path></symbol><symbol id="yi-wrap-text" viewBox="0 0 24 24"><path d="m16 16-3 3 3 3"></path><path d="M3 12h14.5a1 1 0 0 1 0 7H13"></path><path d="M3 19h6"></path><path d="M3 5h18"></path></symbol><symbol id="yi-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"></path></symbol></defs></svg><a class="skip-link" href="#main">跳到内容</a><header class="site-header shell"><a class="site-name" href="/">CattleHorse&#39;s Blog</a><p class="site-description">By accumulating small steps, one can reach a thousand miles.</p><div class="header-row"><div data-astro-transition-persist="appearance" class="appearance" data-enhancement><button type="button" aria-label="明暗模式：跟随系统" data-tooltip="明暗模式：跟随系统" class="icon-button" disabled data-appearance-mode="true" aria-describedby="appearance-mode-description"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-mode-icon="light" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2"></path><path d="M12 20v2"></path><path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path><path d="M2 12h2"></path><path d="M20 12h2"></path><path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-mode-icon="dark" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-mode-icon="system" aria-hidden="true"><rect width="20" height="14" x="2" y="3" rx="2"></rect><line x1="8" x2="16" y1="21" y2="21"></line><line x1="12" x2="12" y1="17" y2="21"></line></svg></button><span id="appearance-mode-description" hidden>切换为浅色</span><button type="button" aria-label="选择主题色" data-tooltip="选择主题色" class="icon-button palette-toggle" popovertarget="palette-menu" disabled></button><div id="palette-menu" class="appearance-menu palette-menu" role="group" aria-label="主题色" popover="auto"><button class="palette-option" type="button" data-swatch="indigo" data-tooltip="靛蓝" aria-label="靛蓝" aria-pressed="true"></button><button class="palette-option" type="button" data-swatch="violet" data-tooltip="紫罗兰" aria-label="紫罗兰" aria-pressed="false"></button><button class="palette-option" type="button" data-swatch="teal" data-tooltip="青绿" aria-label="青绿" aria-pressed="false"></button><button class="palette-option" type="button" data-swatch="amber" data-tooltip="琥珀" aria-label="琥珀" aria-pressed="false"></button><button class="palette-option" type="button" data-swatch="rose" data-tooltip="玫瑰" aria-label="玫瑰" aria-pressed="false"></button><button class="palette-option" type="button" data-swatch="graphite" data-tooltip="石墨" aria-label="石墨" aria-pressed="false"></button></div><button type="button" aria-label="调整字号" data-tooltip="调整字号" class="icon-button" popovertarget="font-menu" disabled><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 16 2.536-7.328a1.02 1.02 1 0 1 1.928 0L22 16"></path><path d="M15.697 14h5.606"></path><path d="m2 16 4.039-9.69a.5.5 0 0 1 .923 0L11 16"></path><path d="M3.304 13h6.392"></path></svg></button><div id="font-menu" class="appearance-menu font-menu" role="group" aria-label="字号" popover="auto"><div class="font-slider" style="--font-ratio:0.25"><div class="font-track" aria-hidden="true"><div class="font-fill"></div><i style="left: 0%"></i><i style="left: 25%"></i><i style="left: 50%"></i><i style="left: 75%"></i><i style="left: 100%"></i></div><input type="range" min="14" max="18" step="1" aria-label="全站字号" value="15"><div class="font-thumb" aria-hidden="true"></div></div></div></div><script type="module" src="/_astro/Appearance.astro_astro_type_script_index_0_lang.Ct5b4oiD.js"></script><nav data-astro-transition-persist="desktop-navigation" aria-label="Primary navigation" class="header-desktop"><a href="/" class="header-link" aria-current="location" data-astro-prefetch="tap"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg>Blog</a><a href="/notes/" class="header-link" data-astro-prefetch="tap"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4"></path><path d="M2 6h4"></path><path d="M2 10h4"></path><path d="M2 14h4"></path><path d="M2 18h4"></path><path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"></path></svg>Notes</a><a href="/tags/" class="header-link" data-astro-prefetch="tap"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.172 2a2 2 0 0 1 1.414.586l6.71 6.71a2.4 2.4 0 0 1 0 3.408l-4.592 4.592a2.4 2.4 0 0 1-3.408 0l-6.71-6.71A2 2 0 0 1 6 9.172V3a1 1 0 0 1 1-1z"></path><path d="M2 7v6.172a2 2 0 0 0 .586 1.414l6.71 6.71a2.4 2.4 0 0 0 3.191.193"></path><circle cx="10.5" cy="6.5" r=".5" fill="currentColor"></circle></svg>Tags</a><a href="/index.xml" class="header-link" data-astro-prefetch="tap"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9"></path><path d="M4 4a16 16 0 0 1 16 16"></path><circle cx="5" cy="19" r="1"></circle></svg>RSS</a><a href="https://github.com/cattle0horse" class="header-link" data-astro-prefetch="tap"><span class="header-link-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M9 19c-4 1-4-2-6-2m12 4v-3.5c0-1-.2-1.6-.6-2 3.2-.4 6.6-1.6 6.6-6A4.7 4.7 0 0 0 20 6c.3-1 .2-2-.2-3-1.7-.5-3.6 1-3.6 1a12 12 0 0 0-6.4 0s-1.9-1.5-3.6-1C5.8 4 5.7 5 6 6a4.7 4.7 0 0 0-1 3.5c0 4.4 3.4 5.6 6.6 6-.4.4-.6 1-.6 2V21"/></svg>
+</span>Github</a></nav><details class="header-menu"><summary class="header-menu-toggle" aria-label="Blog · Primary navigation"><span>Blog</span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></summary><nav aria-label="Primary navigation"><a href="/" class="header-link" aria-current="location" data-astro-prefetch="tap"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"></path><path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg>Blog</a><a href="/notes/" class="header-link" data-astro-prefetch="tap"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4"></path><path d="M2 6h4"></path><path d="M2 10h4"></path><path d="M2 14h4"></path><path d="M2 18h4"></path><path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z"></path></svg>Notes</a><a href="/tags/" class="header-link" data-astro-prefetch="tap"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.172 2a2 2 0 0 1 1.414.586l6.71 6.71a2.4 2.4 0 0 1 0 3.408l-4.592 4.592a2.4 2.4 0 0 1-3.408 0l-6.71-6.71A2 2 0 0 1 6 9.172V3a1 1 0 0 1 1-1z"></path><path d="M2 7v6.172a2 2 0 0 0 .586 1.414l6.71 6.71a2.4 2.4 0 0 0 3.191.193"></path><circle cx="10.5" cy="6.5" r=".5" fill="currentColor"></circle></svg>Tags</a><a href="/index.xml" class="header-link" data-astro-prefetch="tap"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9"></path><path d="M4 4a16 16 0 0 1 16 16"></path><circle cx="5" cy="19" r="1"></circle></svg>RSS</a><a href="https://github.com/cattle0horse" class="header-link" data-astro-prefetch="tap"><span class="header-link-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M9 19c-4 1-4-2-6-2m12 4v-3.5c0-1-.2-1.6-.6-2 3.2-.4 6.6-1.6 6.6-6A4.7 4.7 0 0 0 20 6c.3-1 .2-2-.2-3-1.7-.5-3.6 1-3.6 1a12 12 0 0 0-6.4 0s-1.9-1.5-3.6-1C5.8 4 5.7 5 6 6a4.7 4.7 0 0 0-1 3.5c0 4.4 3.4 5.6 6.6 6-.4.4-.6 1-.6 2V21"/></svg>
+</span>Github</a></nav></details></div></header><script type="module" src="/_astro/SiteHeader.astro_astro_type_script_index_0_lang.CNd6NUmg.js"></script><div data-astro-transition-persist="navigation-loading" class="navigation-loading" role="status" aria-live="polite"><span class="navigation-progress" aria-hidden="true"></span><span class="navigation-loading-label"><span class="navigation-loading-text">正在加载…</span></span></div><main data-astro-transition-scope="astro-toeilhol-2" id="main"><article class="article shell" data-entry-detail="/posts/csapp/1-computer-system-walk/"><div class="reading-scroll-root" data-reading-scroll-controls><div class="reading-scroll-controls" aria-label="页面滚动"><button type="button" aria-label="滚动到底部" data-tooltip="滚动到底部" class="icon-button reading-scroll-button"><span class="reading-scroll-progress" aria-hidden="true"><span class="reading-scroll-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-scroll-icon="down" aria-hidden="true"><path d="M12 5v14"></path><path d="m19 12-7 7-7-7"></path></svg><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-scroll-icon="up" aria-hidden="true"><path d="m5 12 7-7 7 7"></path><path d="M12 19V5"></path></svg></span></span></button></div></div><header class="article-heading"><h1 class="article-title"><span data-entry-part="title" class="entry-title-phrases">1.计算机<wbr>系<wbr>统漫步</span></h1><div class="article-meta-row"><div class="article-metadata"><time class="entry-date" datetime="2025-03-19T00:00:00.000Z" data-entry-part="time">2025.03.19 · 08:00</time><a class="tag-link" href="/tags/csapp/">#CSAPP</a></div><div class="article-toolbar" role="group" aria-label="原文操作"><a class="icon-button article-source" href="/posts/csapp/1-computer-system-walk.md" data-tooltip="查看原始 Markdown" aria-label="查看原始 Markdown" data-astro-reload><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"></path><path d="M14 2v5a1 1 0 0 0 1 1h5"></path><path d="M10 12.5 8 15l2 2.5"></path><path d="m14 12.5 2 2.5-2 2.5"></path></svg></a><span class="copy-control" data-enhancement="" data-reading-actions=""><button type="button" aria-label="复制正文 Markdown" data-tooltip="复制正文 Markdown" class="icon-button" data-reading-action="copy" data-source="/posts/csapp/1-computer-system-walk/body.md"><span class="copy-feedback" aria-hidden="true"><svg class="copy-idle" viewBox="0 0 24 24" aria-hidden="true"><use href="#yi-copy"></use></svg><svg class="copy-pending" viewBox="0 0 24 24" aria-hidden="true"><use href="#yi-loader-circle"></use></svg><svg class="copy-success" viewBox="0 0 24 24" aria-hidden="true"><use href="#yi-check"></use></svg><svg class="copy-error" viewBox="0 0 24 24" aria-hidden="true"><use href="#yi-circle-alert"></use></svg></span></button><span role="status" class="sr-only"></span></span></div></div></header><nav class="toc-desktop" aria-label="文章目录" data-article-toc="entry-posts_2Fcsapp_2F1-computer-system-walk"><h2 class="toc-heading">文章目录</h2><div class="scroll-fade scroll-fade--block"><div class="toc-scroll" data-toc-scroll><div class="toc-track"><ol class="toc-links"><li data-depth="2"><a href="#1%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5" data-astro-reload><span class="entry-title-phrases">1.计算机<wbr>系<wbr>统漫步</span></a></li><li data-depth="3"><a href="#helloworld-%E7%A8%8B%E5%BA%8F%E7%9A%84%E4%B8%80%E7%94%9F%E7%AE%80%E8%BF%B0" data-astro-reload><span class="entry-title-phrases">HelloWorld <wbr>程序<wbr>的<wbr>一生<wbr>简述</span></a></li><li data-depth="3"><a href="#%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E7%9A%84%E7%A1%AC%E4%BB%B6%E7%BB%84%E6%88%90" data-astro-reload><span class="entry-title-phrases">计算机<wbr>系统<wbr>的<wbr>硬件<wbr>组成</span></a></li><li data-depth="3"><a href="#%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F" data-astro-reload><span>操作系统</span></a></li><li data-depth="4"><a href="#%E8%BF%9B%E7%A8%8B" data-astro-reload><span>进程</span></a></li><li data-depth="4"><a href="#%E7%BA%BF%E7%A8%8B" data-astro-reload><span>线程</span></a></li><li data-depth="4"><a href="#%E8%99%9A%E6%8B%9F%E5%86%85%E5%AD%98" data-astro-reload><span class="entry-title-phrases">虚拟内<wbr>存</span></a></li><li data-depth="4"><a href="#%E6%96%87%E4%BB%B6" data-astro-reload><span>文件</span></a></li><li data-depth="3"><a href="#%E7%BD%91%E7%BB%9C" data-astro-reload><span>网络</span></a></li><li data-depth="3"><a href="#%E5%B9%B6%E5%8F%91%E8%AE%A1%E7%AE%97" data-astro-reload><span class="entry-title-phrases">并<wbr>发计算</span></a></li><li data-depth="4"><a href="#%E7%BA%BF%E7%A8%8B%E7%BA%A7%E5%B9%B6%E5%8F%91" data-astro-reload><span class="entry-title-phrases">线<wbr>程级<wbr>并<wbr>发</span></a></li><li data-depth="4"><a href="#%E6%8C%87%E4%BB%A4%E7%BA%A7%E5%B9%B6%E8%A1%8C" data-astro-reload><span class="entry-title-phrases">指<wbr>令级<wbr>并行</span></a></li><li data-depth="4"><a href="#%E5%8D%95%E6%8C%87%E4%BB%A4---%E5%A4%9A%E6%95%B0%E6%8D%AE" data-astro-reload><span class="entry-title-phrases">单指令 <wbr>- <wbr>多数<wbr>据</span></a></li><li data-depth="2"><a href="#reference" data-astro-reload><span>Reference</span></a></li></ol><span class="toc-indicator" aria-hidden="true"></span></div></div></div></nav><div id="entry-posts_2Fcsapp_2F1-computer-system-walk" class="reading" data-has-images><h2 id="1计算机系统漫步" class="entry-title-phrases">1.计算机<wbr>系<wbr>统漫步<a class="heading-permalink" href="#1%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5" aria-label="章节链接" data-astro-reload=""></a></h2>
+<p>为什么要了解编译系统是如何工作的？</p>
+<ul>
+<li>优化程序性能</li>
+<li>理解链接时出现的错误</li>
+<li>避免安全漏洞</li>
+</ul>
+<h3 id="helloworld-程序的一生简述" class="entry-title-phrases">HelloWorld <wbr>程序<wbr>的<wbr>一生<wbr>简述<a class="heading-permalink" href="#helloworld-%E7%A8%8B%E5%BA%8F%E7%9A%84%E4%B8%80%E7%94%9F%E7%AE%80%E8%BF%B0" aria-label="章节链接" data-astro-reload=""></a></h3>
+<p><span class="loading-image-frame is-loading" style="--image-width:1440px;--image-ratio:1440/305"><a href="/posts/csapp/1-computer-system-walk/attachments/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319131409323.png" aria-label="查看原图" data-image-zoom="" data-astro-reload=""><img alt="" loading="lazy" decoding="async" sizes="auto, (max-width: 720px) 100vw, 720px" data-astro-image="constrained" data-astro-image-pos="center" width="1440" height="305" src="/_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319131409323.KxMgWf1b_PNv1q.webp" srcset="/_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319131409323.KxMgWf1b_Z1cpAzL.webp 400w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319131409323.KxMgWf1b_Z1RnypF.webp 800w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319131409323.KxMgWf1b_Z5TWrg.webp 1200w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319131409323.KxMgWf1b_PNv1q.webp 1440w"></a></span></p>
+<p>一个 C 语言程序（例如 <code>hello.c</code>）从编写到执行再到结束的整个生命周期</p>
+<ol>
+<li><strong>编译过程</strong>：
+<ul>
+<li>C 语言是一种高级语言，计算机无法直接理解。为了让计算机能够执行 C 语言程序，必须将其转换为机器语言。这一过程称为编译。</li>
+<li>编译过程涉及多个步骤：
+<ul>
+<li><strong>预处理</strong>（cpp）：处理源代码中的预处理指令（如 <code>#include</code> 和 <code>#define</code>）。生成 <code>hello.i</code> 文件</li>
+<li><strong>编译</strong>（cc1）：将预处理后的代码转换为汇编语言。生成 <code>hello.s</code> 文件</li>
+<li><strong>汇编</strong>（as）：将汇编语言转换为机器语言（目标文件）。生成 <code>hello.o</code> 文件</li>
+<li><strong>链接</strong>（ld）：将目标文件与所需的库文件 (如 <code>printf.o</code>) 链接，生成最终的可执行文件。</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong>程序执行过程</strong>：
+<ul>
+<li>当用户在 shell 中运行可执行程序时，shell 会调用 <code>fork</code> 函数创建一个子进程。</li>
+<li>创建子进程后，操作系统使用 <code>execve</code> 函数来加载程序的可执行文件，并为其分配虚拟内存。</li>
+<li>程序开始执行，从 <code>main</code> 函数开始，执行相关代码（例如打印信息）。</li>
+</ul>
+</li>
+<li><strong>运行优化</strong>：
+<ul>
+<li>在程序运行过程中，操作系统使用多种机制（如 TLB、页表、缓存等）来提高程序的执行效率。</li>
+</ul>
+</li>
+<li><strong>程序结束与资源回收</strong>：
+<ul>
+<li>程序执行完成后，shell 会回收子进程，操作系统内核会删除与该进程相关的数据结构，并释放占用的资源。</li>
+</ul>
+</li>
+</ol>
+<h3 id="计算机系统的硬件组成" class="entry-title-phrases">计算机<wbr>系统<wbr>的<wbr>硬件<wbr>组成<a class="heading-permalink" href="#%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E7%9A%84%E7%A1%AC%E4%BB%B6%E7%BB%84%E6%88%90" aria-label="章节链接" data-astro-reload=""></a></h3>
+<p><span class="loading-image-frame is-loading" style="--image-width:1920px;--image-ratio:1920/1080"><a href="/posts/csapp/1-computer-system-walk/attachments/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319151147368.png" aria-label="查看原图" data-image-zoom="" data-astro-reload=""><img alt="" loading="lazy" decoding="async" sizes="auto, (max-width: 720px) 100vw, 720px" data-astro-image="constrained" data-astro-image-pos="center" width="1920" height="1080" src="/_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319151147368.DfQJF68M_Z21vCct.webp" srcset="/_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319151147368.DfQJF68M_Z20c84L.webp 400w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319151147368.DfQJF68M_Z1tJImi.webp 800w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319151147368.DfQJF68M_OurL5.webp 1200w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319151147368.DfQJF68M_1c6RTd.webp 1600w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319151147368.DfQJF68M_Z21vCct.webp 1920w"></a></span></p>
+<p><strong>CPU(Central Process Unit, 中央处理单元, 处理器)：</strong></p>
+<ul>
+<li><strong>Program Count(PC, 程序计数器，指令指针)</strong>：大小为一个 word(字) 的存储区域，存放某一条指令的地址
+<ul>
+<li>CPU 从通电开始就在不断执行 PC 指向的指令，然后更新 PC 使其指向下一条要执行的指令（注意，下一条要执行的指令与刚刚执行的指令并不一定相邻）</li>
+</ul>
+</li>
+<li><strong>Register file(寄存器文件)</strong>：CPU 中的一个存储设备，由单字长的寄存器组成</li>
+<li><strong>Register(寄存器)</strong>：临时存放数据的空间，保存计算结果，每个寄存器有自己唯一的名字</li>
+<li><strong>ALU(Arithmetic Logic Unit, 算术逻辑单元)</strong>：复制寄存器中保存的值执行算术运算，并保存到寄存器中
+<ul>
+<li>以计算两个变量 a+b 的和为例：
+<ul>
+<li>CPU 进行数据的加载：CPU 从内存中读取 a 的值暂存至寄存器 X 中，读取 B 的至暂存至寄存器 Y 中（这个操作会覆盖寄存器中原来的值）</li>
+<li>ALU 复制寄存器 X 和 Y 中保存的数值，进行算数运算，并保存到寄存器 X 或 Y 中</li>
+</ul>
+</li>
+</ul>
+</li>
+<li><strong>Main Memory(主存, 内存)</strong>：CPU 在执行程序时，内存主要存放程序的指令及数据，由 RAM(随机访问存储器) 组成，可以看作一个从 0 开始的数组，每个字节都有相应的地址</li>
+<li><strong>Bus(总线)</strong>：负责将信息从一个部件传递到另一个部件，通常总线被设计成传送固定长度的字节块，也就是 word(字)</li>
+<li><strong>输入输出设备</strong>：如鼠标、键盘、显示器、磁盘等，通过控制器或适配器与 IO 总线相连。</li>
+</ul>
+<blockquote>
+<p>对于 字长 (word size) 为 32 位的机器 1word = 4Byte
+对于 字长为 64 位的机器 1word = 8Byte</p>
+</blockquote>
+<p>通过 shell 执行一个编译好的 hello 可执行文件（打印 <code>Hello World</code>）理解：</p>
+<ol>
+<li>键盘输入 <code>./hello</code> 字符串</li>
+<li>shell 将输入字符逐一读入 CPU 中的寄存器
+<ul>
+<li>键盘 -> USB 控制器 -> IO 总线 -> IO Bridge -> ... -> 寄存器</li>
+</ul>
+</li>
+<li>CPU 确定存储的内存位置并将其放入内存中
+<ul>
+<li>寄存器 -> ... -> IO Bridge -> ... -> 内存</li>
+</ul>
+</li>
+<li>CPU 将 hello 中的数据和代码从磁盘复制到内存，利用 DMA(Direct Memory Access) 技术，数据不经过 CPU 直接到达内存</li>
+<li>CPU 执行代码</li>
+<li>CPU 将 <code>Hello World\n</code> 字符串从内存复制到寄存器文件，再从寄存器复制到显示设备</li>
+</ol>
+<p>数据需要在多个地方（磁盘、内存、处理器、IO 设备）之间搬运，系统设计人员的一个主要任务就是缩短信息搬运所花费的时间</p>
+<p>通常情况下：</p>
+<ul>
+<li>大容量的存储设备的存取速度比小容量的慢</li>
+<li>运行速度更快的设备的价格相对于低速设备更贵</li>
+</ul>
+<p>由于存储设备的容量、速度与价格，为了提高字的传递速度，设计了<strong>多级缓存</strong>，其主要思想就是「<strong>上一层存储设备是下一层存储设备的高速缓存</strong>」</p>
+<p><span class="loading-image-frame is-loading" style="--image-width:1920px;--image-ratio:1920/1080"><a href="/posts/csapp/1-computer-system-walk/attachments/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135940441.png" aria-label="查看原图" data-image-zoom="" data-astro-reload=""><img alt="" loading="lazy" decoding="async" sizes="auto, (max-width: 720px) 100vw, 720px" data-astro-image="constrained" data-astro-image-pos="center" width="1920" height="1080" src="/_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135940441.CY82p6BV_Z2kymhP.webp" srcset="/_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135940441.CY82p6BV_Z2ITj4.webp 400w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135940441.CY82p6BV_sHuop.webp 800w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135940441.CY82p6BV_vrHFI.webp 1200w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135940441.CY82p6BV_S48NQ.webp 1600w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135940441.CY82p6BV_Z2kymhP.webp 1920w"></a></span>
+<span class="loading-image-frame is-loading" style="--image-width:1920px;--image-ratio:1920/1080"><a href="/posts/csapp/1-computer-system-walk/attachments/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135950947.png" aria-label="查看原图（CSAPP-20250220122121220.png）" data-image-zoom="" data-astro-reload=""><img alt="CSAPP-20250220122121220.png" loading="lazy" decoding="async" sizes="auto, (max-width: 720px) 100vw, 720px" data-astro-image="constrained" data-astro-image-pos="center" width="1920" height="1080" src="/_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135950947.CZOVbdwW_Z2u66Rr.webp" srcset="/_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135950947.CZOVbdwW_UYFkV.webp 400w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135950947.CZOVbdwW_1rr53p.webp 800w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135950947.CZOVbdwW_lTX67.webp 1200w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135950947.CZOVbdwW_Iwoef.webp 1600w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135950947.CZOVbdwW_Z2u66Rr.webp 1920w"></a></span></p>
+<h3 id="操作系统">操作系统<a class="heading-permalink" href="#%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F" aria-label="章节链接" data-astro-reload=""></a></h3>
+<p><span class="loading-image-frame is-loading" style="--image-width:1920px;--image-ratio:1920/1080"><a href="/posts/csapp/1-computer-system-walk/attachments/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951002.png" aria-label="查看原图（CSAPP-20250220122121290.png）" data-image-zoom="" data-astro-reload=""><img alt="CSAPP-20250220122121290.png" loading="lazy" decoding="async" sizes="auto, (max-width: 720px) 100vw, 720px" data-astro-image="constrained" data-astro-image-pos="center" width="1920" height="1080" src="/_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951002.8ubfos7U_Z1swy7g.webp" srcset="/_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951002.8ubfos7U_2r4jp7.webp 400w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951002.8ubfos7U_Z27FpGl.webp 800w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951002.8ubfos7U_1ntvQi.webp 1200w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951002.8ubfos7U_1K5VYq.webp 1600w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951002.8ubfos7U_Z1swy7g.webp 1920w"></a></span></p>
+<p>Operating System(OS，操作系统)：是 Application Program(应用程序) 与 Hardware(硬件) 之间的中间层，所有应用程序对硬件的操作必须通过操作系统完成</p>
+<ul>
+<li>防止应用程序滥用硬件</li>
+<li>提供统一的机制（如进程，虚拟内存，文件）控制复杂的底层硬件（计算机的层层抽象）
+<ul>
+<li>文件是对 IO 设备的抽象</li>
+<li>虚拟内存是对内存和磁盘 IO 的抽象</li>
+<li>进程是对处理器、内存以及 IO 设备的抽象</li>
+</ul>
+</li>
+</ul>
+<p><span class="loading-image-frame is-loading" style="--image-width:1920px;--image-ratio:1920/1080"><a href="/posts/csapp/1-computer-system-walk/attachments/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951036.png" aria-label="查看原图（CSAPP-20250220122121341.png）" data-image-zoom="" data-astro-reload=""><img alt="CSAPP-20250220122121341.png" loading="lazy" decoding="async" sizes="auto, (max-width: 720px) 100vw, 720px" data-astro-image="constrained" data-astro-image-pos="center" width="1920" height="1080" src="/_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951036.DOvGNdWr_ZAjwU4.webp" srcset="/_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951036.DOvGNdWr_Ztk1p8.webp 400w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951036.DOvGNdWr_27nil.webp 800w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951036.DOvGNdWr_2fGx3u.webp 1200w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951036.DOvGNdWr_Z2rSaCj.webp 1600w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951036.DOvGNdWr_ZAjwU4.webp 1920w"></a></span></p>
+<h4 id="进程">进程<a class="heading-permalink" href="#%E8%BF%9B%E7%A8%8B" aria-label="章节链接" data-astro-reload=""></a></h4>
+<p><a href="https://en.wikipedia.org/wiki/Program_(machine)">Program(程序)</a>: 指令、数据及其组织形式的描述</p>
+<p><a href="https://en.wikipedia.org/wiki/Process_(computing)">Process(进程)</a>: 程序执行的实例，即程序进行时，是系统资源分配的基本单位</p>
+<p><span class="loading-image-frame is-loading" style="--image-width:1920px;--image-ratio:1920/1080"><a href="/posts/csapp/1-computer-system-walk/attachments/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951079.png" aria-label="查看原图（CSAPP-20250220122121394.png）" data-image-zoom="" data-astro-reload=""><img alt="CSAPP-20250220122121394.png" loading="lazy" decoding="async" sizes="auto, (max-width: 720px) 100vw, 720px" data-astro-image="constrained" data-astro-image-pos="center" width="1920" height="1080" src="/_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951079.8VHZbz0J_ZGrPwp.webp" srcset="/_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951079.8VHZbz0J_Ztw5VO.webp 400w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951079.8VHZbz0J_1UiKE.webp 800w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951079.8VHZbz0J_29yer9.webp 1200w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951079.8VHZbz0J_2waEzh.webp 1600w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951079.8VHZbz0J_ZGrPwp.webp 1920w"></a></span></p>
+<p>通过 shell 执行 hello 程序理解：</p>
+<ol>
+<li>shell 进程等待用户输入</li>
+<li>shell 进程通过系统调用执行请求
+<ol>
+<li>将控制权从 shell 进程传递给操作系统</li>
+<li>保存 shell 进程的上下文</li>
+<li>创建一个新的 hello 进程及其上下文</li>
+</ol>
+</li>
+<li>hello 进程执行完后，操作系统恢复 shell 进程的上下文，并将控制权交给 shell 进程</li>
+<li>shell 进程继续等待下一个用户输入</li>
+</ol>
+<blockquote>
+<p>Process Context(进程上下文): 进程运行中所需要的所有状态信息，如 当前 PC、寄存器的值、内存中的内容 等</p>
+</blockquote>
+<h4 id="线程">线程<a class="heading-permalink" href="#%E7%BA%BF%E7%A8%8B" aria-label="章节链接" data-astro-reload=""></a></h4>
+<p><a href="https://en.wikipedia.org/wiki/Thread_(computing)">Thread(线程)</a>: CPU 调度和执行的基本单位</p>
+<p>一个进程由多个线程组成，每个线程都运行在进程的上下文中，共享代码和数据</p>
+<h4 id="虚拟内存" class="entry-title-phrases">虚拟内<wbr>存<a class="heading-permalink" href="#%E8%99%9A%E6%8B%9F%E5%86%85%E5%AD%98" aria-label="章节链接" data-astro-reload=""></a></h4>
+<p><a href="https://zh.wikipedia.org/zh-cn/%E8%99%9A%E6%8B%9F%E5%86%85%E5%AD%98">Virtual Memory(虚拟内存)</a>: 计算机系统内存管理的一种技术，它使得应用程序认为它拥有连续可用的内存（虚拟地址空间），并提供了内存安全，进程间隔离等功能</p>
+<p><span class="loading-image-frame is-loading" style="--image-width:1920px;--image-ratio:1920/1080"><a href="/posts/csapp/1-computer-system-walk/attachments/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951116.png" aria-label="查看原图（CSAPP-20250220122121442.png）" data-image-zoom="" data-astro-reload=""><img alt="CSAPP-20250220122121442.png" loading="lazy" decoding="async" sizes="auto, (max-width: 720px) 100vw, 720px" data-astro-image="constrained" data-astro-image-pos="center" width="1920" height="1080" src="/_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951116.Cc8N9FAP_Z21NqJu.webp" srcset="/_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951116.Cc8N9FAP_Z20cH7N.webp 400w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951116.Cc8N9FAP_Z1tKipk.webp 800w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951116.Cc8N9FAP_OcDe4.webp 1200w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951116.Cc8N9FAP_1bO4mc.webp 1600w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951116.Cc8N9FAP_Z21NqJu.webp 1920w"></a></span>
+从下向上看，地址是增大的，最下面是 0 地址</p>
+<p>现代操作系统通常将 <strong>用户空间（User Space）</strong> 和 <strong>内核空间（Kernel Space）</strong> 分开</p>
+<p>虚拟地址空间的典型布局（以 x86_64 Linux 为例）</p>
+<ul>
+<li><strong>用户空间（User Space）</strong>
+<ul>
+<li><strong>从 0x0000000000000000 到 0x00007FFFFFFFFFFF</strong>（Linux x86_64 默认前 128TB）</li>
+<li>主要包括：
+<ol>
+<li><strong>代码段（.text）</strong>：存储程序的可执行代码，通常是 <strong>只读的</strong>。</li>
+<li><strong>数据段（.data/.bss）</strong>：从可执行目标文件中加载而来
+<ul>
+<li><strong>.data</strong>：已初始化的全局和静态变量。</li>
+<li><strong>.bss</strong>：未初始化的全局和静态变量。</li>
+</ul>
+</li>
+<li><strong>堆（Heap）</strong>：
+<ul>
+<li>由 <code>malloc()</code>、<code>new</code> 分配，向高地址扩展。</li>
+</ul>
+</li>
+<li><strong>共享库（Shared Libraries）</strong>：
+<ul>
+<li><code>libc.so</code> 等动态链接库（如 <code>printf</code> 函数），通常加载在中间地址范围（如 0x7Fxxxx）。</li>
+</ul>
+</li>
+<li><strong>栈（Stack）</strong>：
+<ul>
+<li>用于局部变量、函数调用等，<strong>向低地址扩展</strong>。</li>
+</ul>
+</li>
+<li><strong>内存映射区（Memory-Mapped Files &#x26; Anonymous Mapping）</strong>：
+<ul>
+<li><code>mmap()</code> 分配的区域，如共享内存、映射文件等。</li>
+</ul>
+</li>
+</ol>
+</li>
+</ul>
+</li>
+<li><strong>内核空间（Kernel Space）</strong>
+<ul>
+<li><strong>从 0xFFFF800000000000 到 0xFFFFFFFFFFFFFFFF</strong>（Linux x86_64 默认 128TB）</li>
+<li>仅 <strong>操作系统内核</strong> 可访问，通常包括：
+<ul>
+<li>内核代码和数据</li>
+<li>设备驱动程序</li>
+<li>内存管理数据结构（页表等）</li>
+<li>物理地址映射（如 <code>ioremap()</code>）</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<h4 id="文件">文件<a class="heading-permalink" href="#%E6%96%87%E4%BB%B6" aria-label="章节链接" data-astro-reload=""></a></h4>
+<p><span class="loading-image-frame is-loading" style="--image-width:1920px;--image-ratio:1920/1080"><a href="/posts/csapp/1-computer-system-walk/attachments/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319151042979.png" aria-label="查看原图" data-image-zoom="" data-astro-reload=""><img alt="" loading="lazy" decoding="async" sizes="auto, (max-width: 720px) 100vw, 720px" data-astro-image="constrained" data-astro-image-pos="center" width="1920" height="1080" src="/_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319151042979.CAYDeu34_ZurYyE.webp" srcset="/_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319151042979.CAYDeu34_2sXyik.webp 400w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319151042979.CAYDeu34_Z25LaN8.webp 800w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319151042979.CAYDeu34_2ly5oT.webp 1200w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319151042979.CAYDeu34_Z2m1CgT.webp 1600w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319151042979.CAYDeu34_ZurYyE.webp 1920w"></a></span>
+Unix 哲学: 一切皆文件，所有的 IO 设备（包括键盘、磁盘、显示器、网络等）都可以看成文件，系统中所有的输入输出都可以通过读写文件完成</p>
+<h3 id="网络">网络<a class="heading-permalink" href="#%E7%BD%91%E7%BB%9C" aria-label="章节链接" data-astro-reload=""></a></h3>
+<p>CS 编程模型: Client &#x3C;=> Service &#x3C;=> Database</p>
+<p>现代通常使用 ssh 的方式连接远程主机</p>
+<p><span class="loading-image-frame is-loading" style="--image-width:1920px;--image-ratio:1920/1080"><a href="/posts/csapp/1-computer-system-walk/attachments/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319151402035.png" aria-label="查看原图" data-image-zoom="" data-astro-reload=""><img alt="" loading="lazy" decoding="async" sizes="auto, (max-width: 720px) 100vw, 720px" data-astro-image="constrained" data-astro-image-pos="center" width="1920" height="1080" src="/_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319151402035.J_Ruu_lI_Z2tdHt5.webp" srcset="/_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319151402035.J_Ruu_lI_V1opE.webp 400w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319151402035.J_Ruu_lI_1rsN88.webp 800w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319151402035.J_Ruu_lI_mMmut.webp 1200w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319151402035.J_Ruu_lI_JoMCB.webp 1600w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319151402035.J_Ruu_lI_Z2tdHt5.webp 1920w"></a></span></p>
+<h3 id="并发计算" class="entry-title-phrases">并<wbr>发计算<a class="heading-permalink" href="#%E5%B9%B6%E5%8F%91%E8%AE%A1%E7%AE%97" aria-label="章节链接" data-astro-reload=""></a></h3>
+<p><a href="https://zh.wikipedia.org/zh-cn/%E9%98%BF%E5%A7%86%E8%BE%BE%E5%B0%94%E5%AE%9A%E5%BE%8B">Amdahl's Law(阿姆达尔定律)</a>: 描述 CPU 并行计算效率提升的能力，即加速比</p>
+<p>如何获得更高的计算能力 -> Concurrency and Parallelism(并发性与并行性):</p>
+<ul>
+<li>Thread-Level Concurrency(线程级并发)</li>
+<li>Instruction-Level Parallelism(指令级并行)</li>
+<li>Single-Instruction Multiple-Data Parallelism(单指令 多数据 并行)</li>
+</ul>
+<h4 id="线程级并发" class="entry-title-phrases">线<wbr>程级<wbr>并<wbr>发<a class="heading-permalink" href="#%E7%BA%BF%E7%A8%8B%E7%BA%A7%E5%B9%B6%E5%8F%91" aria-label="章节链接" data-astro-reload=""></a></h4>
+<p>Thread-Level Concurrency(线程级并发): 线程是 CPU 调度的基本单位，通过执行多个线程实现并发</p>
+<p>多核处理器组织结构</p>
+<ul>
+<li>每个 CPU 核心都有自己的 L1 Cache 和 L2 Cache</li>
+<li>多个 CPU 核心共享 L3 Cache</li>
+<li>多个 CPU 核心集成在一颗芯片上</li>
+</ul>
+<p><span class="loading-image-frame is-loading" style="--image-width:1920px;--image-ratio:1920/1080"><a href="/posts/csapp/1-computer-system-walk/attachments/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951151.png" aria-label="查看原图（CSAPP-20250220122121489.png）" data-image-zoom="" data-astro-reload=""><img alt="CSAPP-20250220122121489.png" loading="lazy" decoding="async" sizes="auto, (max-width: 720px) 100vw, 720px" data-astro-image="constrained" data-astro-image-pos="center" width="1920" height="1080" src="/_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951151.CTaf872A_Z1SLR2T.webp" srcset="/_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951151.CTaf872A_Z29WiFu.webp 400w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951151.CTaf872A_Z1DuSX1.webp 800w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951151.CTaf872A_WecUE.webp 1200w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951151.CTaf872A_1jPD3M.webp 1600w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951151.CTaf872A_Z1SLR2T.webp 1920w"></a></span></p>
+<p>Hyperthreading(超线程、同时多线程): 一个 CPU 核心执行多个线程。通过在每个物理核心内部创建多个逻辑线程，使得核心在执行指令时可以同时处理来自两个或更多线程的任务。
+工作原理：</p>
+<ul>
+<li><strong>资源共享</strong>：物理核心内的执行单元（如算术逻辑单元、浮点单元、缓存、总线等）在多个逻辑线程之间共享，但每个逻辑线程拥有独立的寄存器和程序计数器等部件。</li>
+<li><strong>提高资源利用率</strong>：在传统单线程执行中，当某个线程因数据依赖、缓存未命中或等待内存访问等原因导致部分执行单元闲置时，超线程技术允许另一个线程利用这些空闲资源，从而提高整体计算效率。</li>
+</ul>
+<blockquote>
+<p>IO 慢，CPU 计算快，CPU 在等待读取数据时通过线程切换执行其他线程</p>
+</blockquote>
+<p><span class="loading-image-frame is-loading" style="--image-width:1920px;--image-ratio:1920/1080"><a href="/posts/csapp/1-computer-system-walk/attachments/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951188.png" aria-label="查看原图（CSAPP-20250220122121547.png）" data-image-zoom="" data-astro-reload=""><img alt="CSAPP-20250220122121547.png" loading="lazy" decoding="async" sizes="auto, (max-width: 720px) 100vw, 720px" data-astro-image="constrained" data-astro-image-pos="center" width="1920" height="1080" src="/_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951188.DaqNKzlI_1lKkeA.webp" srcset="/_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951188.DaqNKzlI_Z2dy0Qn.webp 400w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951188.DaqNKzlI_Z1H6B8T.webp 800w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951188.DaqNKzlI_ZRpIAM.webp 1200w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951188.DaqNKzlI_ZuNisE.webp 1600w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319135951188.DaqNKzlI_1lKkeA.webp 1920w"></a></span></p>
+<p>简单对比：</p>
+<ul>
+<li><strong>超线程技术</strong>：通过在单个物理核心上同时执行多个逻辑线程，改善了资源利用率和多任务并行处理能力，尤其在存在内存延迟和 I/O 等瓶颈时能有效隐藏等待时间，但在纯计算密集型任务中由于资源竞争，性能提升有限，同时需要处理线程间的资源竞争和同步问题。</li>
+<li><strong>单线程技术</strong>：每个核心仅处理一个线程，虽然在资源利用上可能出现浪费，但在不需要等待其他资源时能充分发挥核心的全部计算能力。</li>
+</ul>
+<h4 id="指令级并行" class="entry-title-phrases">指<wbr>令级<wbr>并行<a class="heading-permalink" href="#%E6%8C%87%E4%BB%A4%E7%BA%A7%E5%B9%B6%E8%A1%8C" aria-label="章节链接" data-astro-reload=""></a></h4>
+<p>Instruction-Level Parallelism(指令级并行): 同时执行多条指令</p>
+<p>实现技术：</p>
+<ul>
+<li>Pipelinin(流水线)
+<ul>
+<li>将指令执行过程分为多个连续的阶段（如取指、译码、执行、访存、写回），每个阶段由不同的硬件模块负责。多条指令在不同阶段上“并行”运行，相当于生产线上的各个工序同时工作。</li>
+</ul>
+</li>
+<li>分支预测
+<ul>
+<li>现代处理器通过预测程序中的分支走向，提前加载并执行可能需要用到的指令。如果预测正确，能大幅减少因分支判断导致的延迟；如果预测错误，处理器会回滚错误的投机执行结果。</li>
+</ul>
+</li>
+<li>...</li>
+</ul>
+<p><span class="loading-image-frame is-loading" style="--image-width:1920px;--image-ratio:1920/1080"><a href="/posts/csapp/1-computer-system-walk/attachments/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319152652909.png" aria-label="查看原图" data-image-zoom="" data-astro-reload=""><img alt="" loading="lazy" decoding="async" sizes="auto, (max-width: 720px) 100vw, 720px" data-astro-image="constrained" data-astro-image-pos="center" width="1920" height="1080" src="/_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319152652909.D-URQg5e_2i4K5v.webp" srcset="/_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319152652909.D-URQg5e_6nfKC.webp 400w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319152652909.D-URQg5e_BOEt6.webp 800w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319152652909.D-URQg5e_3SGf8.webp 1200w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319152652909.D-URQg5e_qv7ng.webp 1600w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319152652909.D-URQg5e_2i4K5v.webp 1920w"></a></span></p>
+<h4 id="单指令---多数据" class="entry-title-phrases">单指令 <wbr>- <wbr>多数<wbr>据<a class="heading-permalink" href="#%E5%8D%95%E6%8C%87%E4%BB%A4---%E5%A4%9A%E6%95%B0%E6%8D%AE" aria-label="章节链接" data-astro-reload=""></a></h4>
+<p>SIMD(Single Instruction Multiple Data，单指令多数据): 单指令产生多个并行操作 (处理声音、视频)</p>
+<p><span class="loading-image-frame is-loading" style="--image-width:1920px;--image-ratio:1920/1080"><a href="/posts/csapp/1-computer-system-walk/attachments/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319154425711.png" aria-label="查看原图" data-image-zoom="" data-astro-reload=""><img alt="" loading="lazy" decoding="async" sizes="auto, (max-width: 720px) 100vw, 720px" data-astro-image="constrained" data-astro-image-pos="center" width="1920" height="1080" src="/_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319154425711.CFj7ZPq8_kWQQO.webp" srcset="/_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319154425711.CFj7ZPq8_Z25xdi3.webp 400w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319154425711.CFj7ZPq8_Z1z5Nzz.webp 800w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319154425711.CFj7ZPq8_Z1SdbXy.webp 1200w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319154425711.CFj7ZPq8_Z1vAKPq.webp 1600w, /_astro/1.%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F%E6%BC%AB%E6%AD%A5-20250319154425711.CFj7ZPq8_kWQQO.webp 1920w"></a></span></p>
+<h2 id="reference">Reference<a class="heading-permalink" href="#reference" aria-label="章节链接" data-astro-reload=""></a></h2>
+<ul>
+<li><a href="https://zhuanlan.zhihu.com/p/513307151">计算机系统漫游：HelloWorld 的一生 - 潜龙勿用</a></li>
+<li><a href="https://www.bilibili.com/video/BV1cD4y1D7uR/">【CSAPP-深入理解计算机系统】1-1.计算机系统漫游 - 九曲阑干</a></li>
+<li><a href="https://www.bilibili.com/video/BV115411h72j/">【CSAPP-深入理解计算机系统】1-2.计算机系统漫游 - 九曲阑干</a></li>
+<li><a href="https://www.bilibili.com/video/BV1mi4y137g8/">【CSAPP-深入理解计算机系统】1-3.计算机系统漫游 - 九曲阑干</a></li>
+<li><a href="https://www.bilibili.com/video/BV1MC4y1t77F/">【CSAPP-深入理解计算机系统】1-4.计算机系统漫游 - 九曲阑干</a></li>
+</ul><template data-image-retry><button class="loading-failed" type="button" hidden><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="2" x2="22" y1="2" y2="22"></line><path d="M10.41 10.41a2 2 0 1 1-2.83-2.83"></path><line x1="13.5" x2="6" y1="13.5" y2="21"></line><line x1="18" x2="21" y1="12" y2="15"></line><path d="M3.59 3.59A2 2 0 0 0 3 5v14a2 2 0 0 0 2 2h14c.55 0 1.052-.22 1.41-.59"></path><path d="M21 15V5a2 2 0 0 0-2-2H9"></path></svg><span>点击重试</span></button></template></div></article><script>(function(){function e(e,t){return Symbol.for(t?`yinyang.${e}:${t}`:`yinyang.${e}`)}function t(t,n,r){return Reflect.get(t,e(n,r))}function n(t,n,r,i){Reflect.set(t,e(n,i),r)}function r(t,n,r){Reflect.deleteProperty(t,e(n,r))}function i(e,t,n,r){let i=e=>{e instanceof CustomEvent?n(e.detail,e):n(e)};return e.addEventListener(t,i,r),()=>e.removeEventListener(t,i,r)}(function(e,a,o){let s=!!o?.fallback,c=t(document,`reading-feature`,e);if(c){if(s||!c.fallback){c.update();return}c.dispose()}let l=/* @__PURE__ */ new Map,u=new AbortController;function d(t=document){for(let[e,t]of l)e.isConnected||(t?.(),l.delete(e));if(!t)return;let n=t instanceof HTMLElement&&t.matches(e)?[t]:t.querySelectorAll(e);for(let e of n)l.has(e)||l.set(e,a(e))}n(document,`reading-feature`,{update:d,dispose:function(){u.abort();for(let[,e]of l)e?.();l.clear(),r(document,`reading-feature`,e)},fallback:s},e),document.addEventListener(`astro:after-swap`,()=>d(),{signal:u.signal}),i(document,`yinyang:reading-update`,e=>d(e),{signal:u.signal}),d()})(`[data-has-images]`,function(e){let t=e.querySelector(`[data-image-retry]`)?.content.firstElementChild;if(!(t instanceof HTMLButtonElement))return;let n=[...e.querySelectorAll(`.loading-image-frame > img, .loading-image-frame > a > img`)],r=[];for(let e of n){let n=e.closest(`.loading-image-frame`),i=new URL(e.src,location.href),a=!1,o=t.cloneNode(!0),s=o.querySelector(`span`);n.append(o);let c=()=>{n.classList.remove(`is-loading`,`is-failed`,`is-retrying`),n.classList.add(`is-loaded`),document.activeElement===o&&n instanceof HTMLElement&&(n.tabIndex=-1,n.focus({preventScroll:!0})),o.hidden=!0},l=async()=>{let t=e.currentSrc;await e.decode().catch(()=>void 0),!a&&e.currentSrc===t&&e.naturalWidth&&c()},u=()=>{n.classList.remove(`is-loading`,`is-loaded`,`is-retrying`),n.classList.add(`is-failed`),o.removeAttribute(`aria-disabled`),s.textContent=`点击重试`,o.hidden=!1},d=t=>{if(t.preventDefault(),o.hasAttribute(`aria-disabled`)||!/^https?:$/u.test(i.protocol))return;let r=new URL(e.currentSrc||i.href);r.searchParams.set(`retry`,String(Date.now())),n.classList.remove(`is-failed`),n.classList.add(`is-loading`,`is-retrying`),o.setAttribute(`aria-disabled`,`true`),s.textContent=`正在重试`,e.removeAttribute(`srcset`),e.loading=`eager`,e.src=r.href};e.addEventListener(`load`,l),e.addEventListener(`error`,u),o.addEventListener(`click`,d),r.push(()=>{a=!0,e.removeEventListener(`load`,l),e.removeEventListener(`error`,u),o.removeEventListener(`click`,d),o.remove()}),e.complete&&(e.naturalWidth?c():u())}return()=>{r.forEach(e=>e())}})})();</script></main></body></html><script type="module" src="/_astro/SiteLayout.astro_astro_type_script_index_0_lang.C68FeioO.js"></script>

@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /*/body.md
+Disallow: /404-articles.json
+
+Sitemap: https://cattle0horse.github.io/sitemap.xml
