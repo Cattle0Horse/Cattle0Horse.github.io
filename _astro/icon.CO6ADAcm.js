@@ -1,0 +1,1 @@
+import{n as e,t}from"./morph-icon.DW-hm4eZ.js";function n(n,r){let i=t(`appearance-morph-icon`,e[r]);for(let e of n.querySelectorAll(`.appearance-morph-icon`))e.remove();return n.append(i.svg),n.dataset.morphIcon=``,{animate(t){i.morphTo(e[t])},destroy(){i.dispose(),delete n.dataset.morphIcon}}}export{n as mountAppearanceIcon};

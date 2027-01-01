@@ -1,0 +1,18 @@
+{
+  "name": "CattleHorse's Blog",
+  "short_name": "CattleHorse's Blog",
+  "description": "By accumulating small steps, one can reach a thousand miles.",
+  "lang": "zh-CN",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fcf8f0",
+  "theme_color": "#fcf8f0",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "type": "image/png",
+      "sizes": "256x256"
+    }
+  ]
+}

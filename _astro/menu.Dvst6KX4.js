@@ -1,0 +1,1 @@
+var e=`.header-menu[open]`;function t(e,t){e&&(e.open=!1,t&&e.querySelector(`summary`)?.focus({preventScroll:!0}))}export{e as n,t};
